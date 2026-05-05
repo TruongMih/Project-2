@@ -1,0 +1,34 @@
+:root{
+    
+    --color-text:#777780;
+    --color-text-2: #000;
+    
+    --color-job:#FFCAFF;
+    --color-text-hover: #FFBCD8;
+
+    --color-icon: #9B5CDB;
+
+    --color-bg: #F8F8F8;
+
+    --color-item: #8261EE;
+    --color-item-2: #FF589E;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+.total{
+    justify-content: center;
+    align-items: center;
+}
+
+.line{
+    background-color: var(--color-bg);
+}
+.hr{
+    width: 100%;
+    height: 1px;
+    border-bottom: 1px solid #eee;
+    margin-top: 100px;
+}
