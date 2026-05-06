@@ -287,3 +287,72 @@
     color: var(--color-item-2);
 }
 /* End Section Question */
+
+/* Pricing plans */
+.Pricing-plans{
+    padding: 100px 0;
+    background-color: var(--color-bg-2);
+}
+.Pricing-plans .inner-content{
+    text-align: center;
+}
+.Pricing-plans .inner-content .inner-title{
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 0.5 px;
+    margin-bottom: 10px;
+}
+.Pricing-plans .inner-content .inner-desc p{
+    font-size: 16px;
+    color: var(--color-text);
+    padding: 20px;
+    margin-bottom: 40px;
+}
+.Pricing-plans .inner-item{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 20px;
+    background: #ffffff;
+    border-radius: 20px;
+    width: 320px;
+    height: auto;
+}
+.Pricing-plans .inner-item .inner-pack{
+    font-size:18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.Pricing-plans .inner-item .inner-price{
+    padding: 20px 0 13px;
+    background: var(--color-item);
+    color: #ffffff;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.Pricing-plans .inner-item .inner-price .price{
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.Pricing-plans .inner-item .inner-price-special{
+    padding: 20px 0 13px;
+    background: var(--color-item-2);
+    color: #ffffff;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.Pricing-plans .inner-item .inner-price-special .price{
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.Pricing-plans .inner-item .inner-info{
+    font-size: 14px;
+    color: var(--color-text);
+    margin-bottom: 20px;
+}
+.Pricing-plans .inner-item .btn-header:hover{
+    background-color: var(--color-item);
+}
+/* End Pricing plans */
