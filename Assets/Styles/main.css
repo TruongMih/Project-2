@@ -170,4 +170,120 @@
     margin: 0 83px;
 }
 /* End Section-info-2 */
-
+/* Work Process */
+.Work-process{
+    padding: 150px 0;
+    background-image: url(../Images/work-process-bg.png);
+    background-size: cover;
+    background-position: center;
+}
+.Work-process .inner-content{
+    text-align: center;
+    color: #ffffff;
+}
+.Work-process .inner-content .inner-title{
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 0.5 px;
+    margin-bottom: 40px;
+}
+.Work-process .inner-content .inner-desc p{
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+.Work-process .inner-item{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 20px;
+    background: #ffffff;
+    border-radius: 20px;
+    z-index: 2;
+    position: relative;
+}
+.Work-process .inner-item .inner-logo{
+    margin-bottom: 30px;
+}
+.Work-process .inner-item .inner-title{
+    font-weight: 200;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.Work-process .inner-item .inner-subtitle p{
+    font-size: 13px;
+    line-height: 25px;
+    color: var(--color-text);
+}
+.Work-process .inner-item::after{
+    content:"";
+    width: 160px;
+    height: 20px;
+    border-radius: 20px;
+    position: absolute;
+    padding: 10px 0;;
+    background: var(--color-icon-work-process);
+    bottom: -10px;
+    left: 14px;
+    z-index:-1;
+}
+.Work-process .inner-item::before{
+    content:"";
+    width: 10px;
+    height: 228px;
+    border-radius: 20px;
+    position: absolute;
+    padding: 0 10px 10px 0;
+    background: var(--color-icon-work-process);
+    right: -4px;
+    top: -2px;
+    z-index:-2;
+}
+/* End Work Process */
+/* Section Questions */
+.Section-questions{
+    padding: 100px 0;
+    background-color: var(--color-bg);
+}
+.Section-questions .inner-content{
+    text-align: center;
+}
+.Section-questions .inner-content .inner-title{
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 0.5 px;
+    margin-bottom: 40px;
+}
+.Section-questions .inner-content .inner-desc p{
+    font-size: 22px;
+    color: var(--color-text);
+    padding: 0 15px;
+    margin-bottom: 40px;
+}
+.Section-questions .inner-item{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 20px;
+    background: #ffffff;
+    border-radius: 20px;
+    width: 300px;
+    height: 300px;
+}
+.Section-questions .inner-item .inner-logo{
+    margin-bottom: 30px;
+}
+.Section-questions .inner-item .inner-desc{
+    font-size: 14px;
+    color: var(--color-text);
+    margin-bottom: 10px;
+    padding: 10px
+}
+.Section-questions .inner-item .inner-name{
+    font-size:16px;
+    margin-bottom: 5px;
+}
+.Section-questions .inner-item .inner-position{
+    font-size: 16px;
+    color: var(--color-item-2);
+}
+/* End Section Question */
